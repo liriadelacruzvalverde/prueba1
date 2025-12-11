@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sabor Peruano — Galería</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="site__header">
+    <div class="header__inner container">
+      <h1 class="brand">Sabor <span class="brand--accent">Peruano</span></h1>
+      <nav class="nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Inicio</a></li>
+          <li><a class="nav__link" href="nosotros.html">Nosotros</a></li>
+          <li><a class="nav__link" href="servicios.html">Servicios</a></li>
+          <li><a class="nav__link" href="menu.html">Menú</a></li>
+          <li><a class="nav__link active" href="galeria.html">Galería</a></li>
+          <li><a class="nav__link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="gallery" aria-labelledby="gallery-title">
+      <h2 id="gallery-title">Galería</h2>
+      <p class="gallery__lead">Imágenes representativas del local y nuestros platos.</p>
+
+      <div class="gallery__grid">
+        <!-- Usa imágenes locales o URLs -->
+        <figure class="gallery__item"><img src="https://cdn.recetasderechupete.com/wp-content/uploads/2014/09/ceviche_pescado_peruano.jpg" alt="Ceviche clásico"><figcaption>Ceviche clásico</figcaption></figure>
+        <figure class="gallery__item"><img src="https://buenazo.cronosmedia.glr.pe/original/2023/07/14/64ac3e8c599470217672a906.jpg" alt="Pollo a la brasa"><figcaption>Pollo a la brasa</figcaption></figure>
+        <figure class="gallery__item"><img src="https://i.ytimg.com/vi/ErRIA_Owc58/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCZHq6bDGR9KRIWFxTMjA5QU2p9Jw" alt="Lomo saltado"><figcaption>Lomo saltado</figcaption></figure>
+        <figure class="gallery__item"><img src="https://img.freepik.com/foto-gratis/interior-restaurante_1127-3392.jpg?semt=ais_hybrid&w=740&q=80" alt="Interior del restaurante"><figcaption>Interior</figcaption></figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site__footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year5"></span> Sabor Peruano</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year5').textContent = new Date().getFullYear();</script>
+</body>
+</html>

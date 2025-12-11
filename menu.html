@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sabor Peruano — Menú</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="site__header">
+    <div class="header__inner container">
+      <h1 class="brand">Sabor <span class="brand--accent">Peruano</span></h1>
+      <nav class="nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Inicio</a></li>
+          <li><a class="nav__link" href="nosotros.html">Nosotros</a></li>
+          <li><a class="nav__link" href="servicios.html">Servicios</a></li>
+          <li><a class="nav__link active" href="menu.html">Menú</a></li>
+          <li><a class="nav__link" href="galeria.html">Galería</a></li>
+          <li><a class="nav__link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="menu" aria-labelledby="menu-title">
+      <h2 id="menu-title">Nuestro Menú</h2>
+
+      <div class="menu__grid">
+        <article class="menu__item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsYqOBKZlIlCGZhMJotrR6YjV430wiDRbd0g&s" alt="">
+          <h3>Ceviche Clásico</h3>
+          <p>Fresco del día, ají limo, cebolla morada.</p>
+          <span class="price">S/ 25.00</span>
+        </article>
+
+        <article class="menu__item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5d2WmhIwlO03iUiDw40mQkNYqcR02iiZ0oA&s" alt="">
+          <h3>Lomo Saltado</h3>
+          <p>Carne salteada, papas fritas, tomate.</p>
+          <span class="price">S/ 22.00</span>
+        </article>
+
+        <article class="menu__item">
+            <img src="https://www.eatperu.com/wp-content/uploads/2019/10/pollo-a-la-brasa-with-salad-and-dipping-sauces.jpg" alt="">
+          <h3>Pollo a la Brasa</h3>
+          <p>Acompañado de papas y ensalada.</p>
+          <span class="price">S/ 18.00</span>
+        </article>
+
+        <article class="menu__item">
+            <img src="https://www.shutterstock.com/image-photo/arroz-con-mariscos-perfect-blend-600w-2582187215.jpg" alt="">
+          <h3>Arroz con Mariscos</h3>
+          <p>Mezcla marina con toque de ají amarillo.</p>
+          <span class="price">S/ 24.00</span>
+        </article>
+      </div>
+    </section>
+
+    <aside class="aside">
+      <h3>Nota</h3>
+      <p>Los precios pueden variar según temporada y disponibilidad.</p>
+    </aside>
+  </main>
+
+  <footer class="site__footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year4"></span> Sabor Peruano</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year4').textContent = new Date().getFullYear();</script>
+</body>
+</html>

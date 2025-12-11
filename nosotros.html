@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sabor Peruano — Nosotros</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="site__header">
+    <div class="header__inner container">
+      <h1 class="brand">Sabor <span class="brand--accent">Peruano</span></h1>
+      <nav class="nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Inicio</a></li>
+          <li><a class="nav__link active" href="nosotros.html">Nosotros</a></li>
+          <li><a class="nav__link" href="servicios.html">Servicios</a></li>
+          <li><a class="nav__link" href="menu.html">Menú</a></li>
+          <li><a class="nav__link" href="galeria.html">Galería</a></li>
+          <li><a class="nav__link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="about" aria-labelledby="about-title">
+      <h2 id="about-title">Nuestra historia</h2>
+      <article>
+        <h3>Trayectoria</h3>
+        <p>Desde 2015 trayendo recetas tradicionales con ingredientes locales. Nuestra filosofía: sabor, calidad y calidez en el servicio.</p>
+      </article>
+
+      <article>
+        <h3>Misión</h3>
+        <p>Ofrecer comida peruana auténtica en un ambiente cómodo, con opciones para todos los gustos y eventos.</p>
+      </article>
+
+      <article>
+        <h3>Visión</h3>
+        <p>Ser referentes locales de cocina tradicional con un servicio profesional y sostenible.</p>
+      </article>
+    </section>
+
+    <aside class="aside">
+      <h3>Equipo</h3>
+      <p>Chef principal, Jefe de sala y equipo de apoyo.</p>
+    </aside>
+  </main>
+
+  <footer class="site__footer">
+    <img src="https://cdn.prod.website-files.com/6423e8cf97045d0ac6e9ffb9/6424175f082082363327116c_63ea1ddf2e1e6be3ad84265d_personal-en-un-restaurante.webp" alt="">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year2"></span> Sabor Peruano</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year2').textContent = new Date().getFullYear();</script>
+</body>
+</html>

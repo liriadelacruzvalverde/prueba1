@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sabor Peruano — Inicio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="" rel="stylesheet">
+  <img src="" alt="">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="site__header">
+    <div class="header__inner container">
+      <h1 class="brand">Sabor <span class="brand--accent">Peruano</span></h1>
+      <nav class="nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Inicio</a></li>
+          <li><a class="nav__link" href="nosotros.html">Nosotros</a></li>
+          <li><a class="nav__link" href="servicios.html">Servicios</a></li>
+          <li><a class="nav__link" href="menu.html">Menú</a></li>
+          <li><a class="nav__link" href="galeria.html">Galería</a></li>
+          <li><a class="nav__link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site__main">
+    <!-- Hero principal -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__overlay">
+        <div class="container hero__content">
+          <h2 id="hero-title" class="hero__title">Bienvenido a Sabor Peruano</h2>
+          <p class="hero__lead">Tradición y frescura en cada plato. Reserva, pide para llevar o contrata nuestro catering.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="menu.html">Ver Menú</a>
+            <a class="btn btn--outline" href="contacto.html">Reservar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Introducción -->
+    <section class="intro container" aria-labelledby="intro-title">
+      <h2 id="intro-title">Acerca de nuestro restaurante</h2>
+      <p>Somos un restaurante familiar con recetas tradicionales, ingredientes locales y un servicio pensado para eventos y comidas diarias.</p>
+    </section>
+
+    <!-- Destacados alineados con flexbox -->
+    <section class="destacados container" aria-labelledby="destacados-title">
+      <h2 id="destacados-title">Destacados</h2>
+      <div class="destacados__list">
+        <article class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSSFz0CeE_U6b-pmVsMek1R9ehmaGkka4sGg&s" alt="">
+          <h3 class="card__title">Ceviche Clásico</h3>
+          <p class="card__text">Pescado fresco, limón, ají y cilantro.</p>
+        </article>
+
+        <article class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRin0RNZlA7pj7STN9jkKDgSgQHOfya8p489OVhHLoPfK4o90NsaBvq02EeQRY7rCoBmug&usqp=CAU" alt="">
+          <h3 class="card__title">Pollo a la Brasa</h3>
+          <p class="card__text">Marinado especial + papas crocantes.</p>
+        </article>
+
+        <article class="card">
+            <img src="https://cdn0.matrimonio.com.pe/vendor/4827/3_2/960/jpg/baner1_11_114827.jpeg" alt="">
+          <h3 class="card__title">Eventos & Catering</h3>
+          <p class="card__text">Menús personalizados para empresas y celebraciones.</p>
+        </article>
+      </div>
+    </section>
+
+    <aside class="container aside">
+      <h3 class="aside__title">Horario</h3>
+      <p>Lunes - Domingo: 09:00 - 22:00</p>
+    </aside>
+  </main>
+
+  <footer class="site__footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year"></span> Sabor Peruano — Todos los derechos reservados</p>
+      <nav class="footer__nav" aria-label="Enlaces rápidos">
+        <a href="contacto.html">Contacto</a>
+        <a href="servicios.html">Servicios</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    // pequeño script para año actual
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sabor Peruano — Servicios</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="site__header">
+    <div class="header__inner container">
+      <h1 class="brand">Sabor <span class="brand--accent">Peruano</span></h1>
+      <nav class="nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Inicio</a></li>
+          <li><a class="nav__link" href="nosotros.html">Nosotros</a></li>
+          <li><a class="nav__link active" href="servicios.html">Servicios</a></li>
+          <li><a class="nav__link" href="menu.html">Menú</a></li>
+          <li><a class="nav__link" href="galeria.html">Galería</a></li>
+          <li><a class="nav__link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="services" aria-labelledby="services-title">
+      <h2 id="services-title">Servicios</h2>
+
+      <div class="services__grid">
+        <article class="service-card">
+            <img src="https://www.flowww.es/hubfs/Q22023%20Mayo/Blog/como-puedo-mejorar-la-atencion-al-cliente-en-mi-salon-de-belleza.webp" alt="">
+          <h3>Atención en salón</h3>
+          <p>Ambiente agradable y servicio profesional.</p>
+        </article>
+
+        <article class="service-card">
+            <img src="https://img.freepik.com/vector-gratis/personal-entrega-motocicletas-concepto-compras_1150-34879.jpg?semt=ais_hybrid&w=740&q=80" alt="">
+          <h3>Delivery</h3>
+          <p>Pedido por teléfono o WhatsApp con reparto rápido.</p>
+        </article>
+
+        <article class="service-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUuY5fbWla5cDqU7gW7ach7HkfACSZhcXaLA&s" alt="">
+          <h3>Catering para eventos</h3>
+          <p>Menús a medida para reuniones y celebraciones.</p>
+        </article>
+
+        <article class="service-card">
+            <img src="https://img.freepik.com/vector-gratis/reservas-online-servicio-internet-reserva-habitaciones-hotel_107791-4838.jpg" alt="">
+          <h3>Reservas online</h3>
+          <p>Formulario y confirmación rápida por correo.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site__footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year3"></span> Sabor Peruano</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year3').textContent = new Date().getFullYear();</script>
+</body>
+</html>
